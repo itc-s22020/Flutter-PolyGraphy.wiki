@@ -1,1 +1,1 @@
-Welcome to the Flutter-PolyGraphy wiki!
+> [ざっくり設計](https://github.com/itc-s22020/Flutter-PolyGraphy/wiki/%E3%81%96%E3%81%A3%E3%81%8F%E3%82%8A%E8%A8%AD%E8%A8%88)
